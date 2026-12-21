@@ -1,4 +1,4 @@
-package com.mycompany.myaddonlibrary;
+package com.mycompany.mylibrary;
 
 public class MyClass {
 
