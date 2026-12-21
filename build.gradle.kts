@@ -1,5 +1,5 @@
 plugins {
-    id("com.microej.gradle.library") version "1.9.0"
+    id("com.microej.gradle.library") version "2.0.0"
 }
 
 group = "com.mycompany"
@@ -10,8 +10,8 @@ dependencies {
     implementation("ej.api:edc:1.3.7")
     implementation("ej.api:bon:1.4.4")
 
-    //Uncomment the microejVee dependency to set the VEE Port or Kernel to use
-    //testMicroejVee("com.mycompany:myvee:1.0.0")
+    // Replace this dependency to set the VEE Port or Kernel to use
+    testMicroejVee("com.microej.veeport.imx93:vee-port:3.2.0")
 }
 
 testing {
