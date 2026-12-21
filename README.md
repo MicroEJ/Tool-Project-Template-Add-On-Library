@@ -1,6 +1,6 @@
 # Overview
 
-MicroEJ Add-on Library: `<NAME>`.
+MicroEJ Library: `<NAME>`.
 
 # Usage
 
